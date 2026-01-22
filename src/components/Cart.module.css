@@ -1,0 +1,49 @@
+.cartListWrapper {
+  display: grid;
+  grid-template-columns: 700px 1fr;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 48px;
+  position: relative;
+}
+
+.cartReset {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.cartList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cartList li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border: 1px solid #eee;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  padding: 0 20px;
+}
+.cartList li img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cartList li button {
+  background-color: #ccc;
+  padding: 6px 12px;
+}
+
+.cartinfo {
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #eee;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
