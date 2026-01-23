@@ -48,7 +48,7 @@ export function CartProvider({ children }) {
   }
 
   //전체 비우기
-  const clearItmes = () => {
+  const clearItems = () => {
     setCartItems([]);
   }
 
@@ -67,7 +67,7 @@ export function CartProvider({ children }) {
   }, [cartItems]);
  
   // const value = useMemo(()=>{return {cartItems, addItem, count}}, [cartItems,count]);
-  const value = useMemo(()=>({cartItems, addItem, incQty, decQty, removeItem, clearItmes, count, totalPrice}), [cartItems,count, totalPrice]);
+  const value = useMemo(()=>({cartItems, addItem, incQty, decQty, removeItem, clearItems, count, totalPrice}), [cartItems,count, totalPrice]);
   
   return (
     <CartContext.Provider value={value}>

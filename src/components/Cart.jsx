@@ -2,18 +2,18 @@ import styles from './Cart.module.css';
 import { useCart } from '../cart/CartContext';
 
 export default function Cart() {
-  const { cartItems, incQty, decQty, removeItem, clearItmes, totalPrice } = useCart();
-  console.log(cartItems);
+  const { cartItems, incQty, decQty, removeItem, clearItems, totalPrice } = useCart();
+
   return (
     <div className='conatiner'>
       <h2>Cart Page</h2>
       {
-        cartItems.lnegth === 0 ?
+        cartItems.length=== 0 ?
           <p>장바구니에 상품이 없습니다.</p>
           :
           <div className={styles.cartListWrapper}>
             <button className={styles.cartReset} onClick={() => {
-              if (confirm('정말 모두 비울까요?')) clearItmes()
+              if (confirm('정말 모두 비울까요?')) clearItems()
             }}>전체 비우기</button>
             <ul className={styles.cartList}>
               {
